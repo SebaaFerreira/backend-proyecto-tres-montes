@@ -1,0 +1,14 @@
+# Entorno virtual y dependencias (Lo más importante)
+venv/
+env/
+.venv/
+__pycache__/
+
+# Archivos de entorno y seguridad
+.env
+
+# Base de datos local
+db.sqlite3
+
+# Archivos del sistema
+.DS_Store
